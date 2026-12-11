@@ -1,2 +1,9 @@
-Alamat : kefa
-Hobby : Membaca
+Nama : Maria Urbanus
+Umur :21 Tahun
+Status :Mahasiswa
+Alamat : Kefa
+Bulan Lahir : Desember"
+Hoby : voly,membaca
+
+
+
